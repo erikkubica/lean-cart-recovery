@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Domain: lean-cart-recovery\n"
+
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "Váš e-mail a košík si uložíme, aby sme vám mohli pripomenúť nedokončenú objednávku."
+
+msgid "Did you forget something?"
+msgstr "Zabudli ste niečo v košíku?"
+
+msgid "Your cart is still waiting for you"
+msgstr "Váš košík na vás stále čaká"
+
+msgid "Last reminder: your cart"
+msgstr "Posledná pripomienka vášho košíka"
+
+msgid "You left something in your cart"
+msgstr "Niečo ste nechali v košíku"
+
+msgid "Still thinking it over?"
+msgstr "Ešte sa rozhodujete?"
+
+msgid "Your cart will not wait forever"
+msgstr "Váš košík nebude čakať večne"
+
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "Máte otázku k produktu alebo doprave? Stačí odpísať na tento e-mail."
+
+msgid "Hi %s,"
+msgstr "Dobrý deň %s,"
+
+msgid "Hi,"
+msgstr "Dobrý deň,"
+
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "tieto produkty ste nechali v košíku. Odložili sme vám ich, takže objednávku dokončíte jedným kliknutím."
+
+msgid "Total"
+msgstr "Spolu"
+
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "Dokončite objednávku teraz a získajte zľavu %1$s s kódom %2$s. Uplatní sa automaticky, keď použijete tlačidlo nižšie."
+
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "Dokončite objednávku teraz a získajte zľavu %1$s s kódom %2$s. Uplatní sa automaticky, keď použijete odkaz nižšie."
+
+msgid "Complete your order"
+msgstr "Dokončiť objednávku"
+
+msgid "Do not want these reminders? %s"
+msgstr "Nechcete dostávať tieto pripomienky? %s"
+
+msgid "Unsubscribe"
+msgstr "Odhlásiť sa"
+
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "Platnosť odkazu na košík vypršala. Košík už mohol byť objednaný alebo odstránený."
+
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "Odhlásili ste sa. Ďalšie pripomienky košíka vám už nepošleme."
+
+msgid "This unsubscribe link is not valid."
+msgstr "Tento odkaz na odhlásenie nie je platný."
+
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: Opustený košík zachránený, objednávka č. {order_number}"
+
+msgid "Abandoned cart recovered"
+msgstr "Opustený košík zachránený"
+
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s objednal(a) po %2$d pripomienke/pripomienkach košíka."
+
+msgid "Abandoned cart #%d reminder"
+msgstr "Pripomienka opusteného košíka #%d"
+
+msgid "Recovered abandoned cart #%d."
+msgstr "Zachránený opustený košík #%d."
+
+msgid "Abandoned carts"
+msgstr "Opustené košíky"
+
+msgid "Cart recovery"
+msgstr "Opustené košíky"

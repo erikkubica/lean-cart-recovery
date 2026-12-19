@@ -1,0 +1,20 @@
+<wpml-config>
+	<admin-texts>
+		<key name="lean_cart_recovery_gdpr_text" />
+		<key name="woocommerce_lean_cart_recovery_reminder_1_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_lean_cart_recovery_reminder_2_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_lean_cart_recovery_reminder_3_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+	</admin-texts>
+</wpml-config>
