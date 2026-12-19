@@ -55,5 +55,8 @@ No. Nothing is stored until a valid email is entered on the checkout (or the cus
 From Action Scheduler, every 15 minutes. Use `wp lean-cart-recovery run` to process now.
 
 ## Changelog
+### 1.1.0
+* Translations for 17 locales.
+
 ### 1.0.0
 * First release.

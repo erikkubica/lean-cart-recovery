@@ -1,0 +1,528 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: lean-cart-recovery\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-cart-recovery.php:3
+#: includes/class-privacy.php:139
+msgid "Lean Cart Recovery"
+msgstr "Lean Cart Recovery"
+
+#. Plugin URI of the plugin
+#: lean-cart-recovery.php:4
+msgid "https://github.com/erikkubica/lean-cart-recovery"
+msgstr "https://github.com/erikkubica/lean-cart-recovery"
+
+#. Description of the plugin
+#: lean-cart-recovery.php:5
+msgid "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click."
+msgstr "WooCommerce 向けの軽量なカゴ落ち対策プラグイン。チェックアウト時のカートを保存し、WooCommerce 経由でリマインダーメールを送信して、ワンクリックでカートを復元します。"
+
+#. Author of the plugin
+#: lean-cart-recovery.php:12
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:39
+msgid "Open"
+msgstr "アクティブ"
+
+#: includes/class-admin.php:40
+#: includes/class-admin.php:199
+msgid "Abandoned"
+msgstr "放棄"
+
+#: includes/class-admin.php:41
+msgid "Recovered"
+msgstr "回復済み"
+
+#: includes/class-admin.php:42
+msgid "Ordered"
+msgstr "注文済み"
+
+#: includes/class-admin.php:43
+#: includes/class-admin.php:192
+msgid "Unsubscribed"
+msgstr "配信停止"
+
+#: includes/class-admin.php:44
+#: includes/class-admin.php:193
+msgid "Expired"
+msgstr "期限切れ"
+
+#: includes/class-admin.php:55
+#: includes/class-admin.php:116
+msgid "Settings"
+msgstr "設定"
+
+#: includes/class-admin.php:63
+#: includes/class-admin.php:115
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+#: includes/class-privacy.php:77
+#: includes/class-settings.php:39
+msgid "Abandoned carts"
+msgstr "放棄されたカート"
+
+#. translators: %d: number of carts
+#: includes/class-admin.php:119
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] "%d 件のカートを削除しました。"
+
+#. translators: 1: abandoned count, 2: recovered count, 3: revenue
+#: includes/class-admin.php:124
+#, php-format
+msgid "Last 30 days: <strong>%1$d</strong> abandoned, <strong>%2$d</strong> recovered, <strong>%3$s</strong> recovered revenue."
+msgstr "過去 30 日間: 放棄 <strong>%1$d</strong> 件、回復 <strong>%2$d</strong> 件、回復した売上 <strong>%3$s</strong>。"
+
+#: includes/class-admin.php:135
+msgid "Search email"
+msgstr "メールアドレスを検索"
+
+#. translators: %d: cart id
+#: includes/class-admin.php:150
+#, php-format
+msgid "Abandoned cart #%d"
+msgstr "放棄されたカート #%d"
+
+#: includes/class-admin.php:151
+msgid "All carts"
+msgstr "すべてのカート"
+
+#: includes/class-admin.php:153
+msgid "Cart not found."
+msgstr "カートが見つかりません。"
+
+#: includes/class-admin.php:158
+#: includes/class-list-table.php:37
+#: includes/class-privacy.php:81
+msgid "Email"
+msgstr "メールアドレス"
+
+#: includes/class-admin.php:159
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr "名前"
+
+#: includes/class-admin.php:160
+#: includes/class-privacy.php:89
+msgid "Phone"
+msgstr "電話番号"
+
+#: includes/class-admin.php:161
+#: includes/class-list-table.php:40
+#: includes/class-privacy.php:101
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/class-admin.php:162
+#: includes/class-admin.php:172
+#: includes/class-privacy.php:97
+#: templates/emails/lean-cart-recovery-reminder.php:62
+#: templates/emails/plain/lean-cart-recovery-reminder.php:31
+msgid "Total"
+msgstr "合計"
+
+#: includes/class-admin.php:163
+msgid "Language"
+msgstr "言語"
+
+#: includes/class-admin.php:164
+#: includes/class-list-table.php:41
+#: includes/class-settings.php:90
+msgid "Reminders"
+msgstr "リマインダー"
+
+#: includes/class-admin.php:165
+#: includes/class-list-table.php:43
+msgid "Order"
+msgstr "注文"
+
+#: includes/class-admin.php:171
+#: includes/class-list-table.php:39
+#: includes/class-privacy.php:93
+msgid "Items"
+msgstr "商品"
+
+#: includes/class-admin.php:172
+msgid "Product"
+msgstr "商品"
+
+#: includes/class-admin.php:172
+msgid "Quantity"
+msgstr "数量"
+
+#: includes/class-admin.php:177
+msgid "Timeline"
+msgstr "タイムライン"
+
+#: includes/class-admin.php:179
+msgid "Cart captured"
+msgstr "カートを保存"
+
+#: includes/class-admin.php:180
+msgid "Shopper came back"
+msgstr "買い物客が再訪問"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:182
+#, php-format
+msgid "Reminder %s sent"
+msgstr "リマインダー %s を送信しました"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:184
+#, php-format
+msgid "Reminder %s failed to send"
+msgstr "リマインダー %s の送信に失敗しました"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:186
+#, php-format
+msgid "Reminder %s skipped (email disabled)"
+msgstr "リマインダー %s をスキップしました (メールが無効)"
+
+#: includes/class-admin.php:187
+msgid "Recovery link opened"
+msgstr "回復リンクが開かれました"
+
+#. translators: %s: order id
+#: includes/class-admin.php:189
+#, php-format
+msgid "Recovered by order #%s"
+msgstr "注文 #%s により回復"
+
+#. translators: %s: order id
+#: includes/class-admin.php:191
+#, php-format
+msgid "Ordered before any reminder (order #%s)"
+msgstr "リマインダー送信前に注文済み (注文 #%s)"
+
+#: includes/class-admin.php:194
+msgid "Cart emptied"
+msgstr "カートが空になりました"
+
+#: includes/class-admin.php:213
+msgid "Coupons:"
+msgstr "クーポン:"
+
+#: includes/class-capture.php:103
+#: includes/class-settings.php:81
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "ご注文が完了しなかった場合にお知らせできるよう、メールアドレスとカートの内容を保存します。"
+
+#: includes/class-capture.php:365
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "このカートのリンクは有効期限が切れています。カートはすでに注文済みか、削除された可能性があります。"
+
+#: includes/class-capture.php:435
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "配信を停止しました。今後、カートのリマインダーをお送りすることはありません。"
+
+#: includes/class-capture.php:437
+msgid "This unsubscribe link is not valid."
+msgstr "この配信停止リンクは無効です。"
+
+#: includes/class-email-recovered.php:29
+msgid "Recovered cart"
+msgstr "回復したカート"
+
+#: includes/class-email-recovered.php:30
+msgid "Sent to the store when a shopper orders after a cart reminder."
+msgstr "カートのリマインダー後に買い物客が注文したときにストアへ送信されます。"
+
+#: includes/class-email-recovered.php:48
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: 放棄されたカートが回復しました - 注文 #{order_number}"
+
+#: includes/class-email-recovered.php:57
+msgid "Abandoned cart recovered"
+msgstr "放棄されたカートが回復しました"
+
+#: includes/class-email-recovered.php:123
+msgid "Recipient(s)"
+msgstr "受信者"
+
+#. translators: %s: admin email
+#: includes/class-email-recovered.php:126
+#, php-format
+msgid "Enter recipients (comma separated). Defaults to %s."
+msgstr "受信者を入力してください (カンマ区切り)。初期値は %s です。"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:45
+#, php-format
+msgid "Abandoned cart reminder %d"
+msgstr "放棄カートのリマインダー %d"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:47
+#, php-format
+msgid "Reminder %d sent to shoppers who left items in their cart. Timing and discount are set under WooCommerce > Settings > Cart recovery."
+msgstr "カートに商品を残したままの買い物客に送信されるリマインダー %d。送信タイミングと割引は WooCommerce > 設定 > カート回復 で設定します。"
+
+#: includes/class-email-reminder.php:66
+msgid "Did you forget something?"
+msgstr "お忘れ物はありませんか？"
+
+#: includes/class-email-reminder.php:67
+msgid "Your cart is still waiting for you"
+msgstr "カートの商品がお待ちしています"
+
+#: includes/class-email-reminder.php:68
+msgid "Last reminder: your cart"
+msgstr "最終のお知らせ: カートの商品について"
+
+#: includes/class-email-reminder.php:80
+msgid "You left something in your cart"
+msgstr "カートに商品が残っています"
+
+#: includes/class-email-reminder.php:81
+msgid "Still thinking it over?"
+msgstr "まだお悩み中ですか？"
+
+#: includes/class-email-reminder.php:82
+msgid "Your cart will not wait forever"
+msgstr "カートの商品はいつまでも保存されません"
+
+#: includes/class-email-reminder.php:93
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "商品や配送についてご質問があれば、このメールにそのままご返信ください。"
+
+#. translators: %s: placeholder list
+#: includes/class-email-reminder.php:188
+#, php-format
+msgid "Available placeholders: %s"
+msgstr "使用可能なプレースホルダー: %s"
+
+#: includes/class-list-table.php:38
+msgid "Cart total"
+msgstr "カート合計"
+
+#: includes/class-list-table.php:42
+msgid "Last activity"
+msgstr "最終アクティビティ"
+
+#: includes/class-list-table.php:66
+#: includes/class-list-table.php:161
+msgid "Delete"
+msgstr "削除"
+
+#: includes/class-list-table.php:79
+msgid "All"
+msgstr "すべて"
+
+#: includes/class-list-table.php:160
+msgid "View"
+msgstr "表示"
+
+#. translators: %s: human time difference
+#: includes/class-list-table.php:187
+#, php-format
+msgid "%s ago"
+msgstr "%s前"
+
+#: includes/class-list-table.php:198
+msgid "No carts captured yet."
+msgstr "保存されたカートはまだありません。"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:571
+#, php-format
+msgid "Abandoned cart #%d reminder"
+msgstr "放棄されたカート #%d のリマインダー"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:798
+#, php-format
+msgid "Recovered abandoned cart #%d."
+msgstr "放棄されたカート #%d を回復しました。"
+
+#: includes/class-privacy.php:105
+msgid "Created"
+msgstr "作成日時"
+
+#: includes/class-privacy.php:140
+msgid "When you enter your email address on the checkout page, we save it together with the contents of your cart (and your name and phone number, if entered) so we can remind you by email if you do not finish your order. Every reminder contains a link to stop further reminders. This data is deleted once it is no longer needed, at the latest after the retention period set by the store."
+msgstr "チェックアウトページでメールアドレスを入力すると、ご注文が完了しなかった場合にメールでお知らせできるよう、そのメールアドレスをカートの内容 (入力された場合はお名前と電話番号も) と一緒に保存します。すべてのリマインダーには、以後のリマインダーを停止するためのリンクが含まれています。このデータは不要になった時点で削除され、遅くともストアが設定した保存期間の経過後に削除されます。"
+
+#: includes/class-settings.php:22
+msgid "Cart recovery"
+msgstr "カート回復"
+
+#. translators: %s: URL of the abandoned carts list
+#: includes/class-settings.php:42
+#, php-format
+msgid "Carts are saved once a shopper enters a valid email on the checkout page (logged-in customers automatically). See them under <a href=\"%s\">WooCommerce &gt; Abandoned carts</a>."
+msgstr "買い物客がチェックアウトページで有効なメールアドレスを入力すると、カートが保存されます (ログイン中のお客様は自動的に保存)。保存されたカートは <a href=\"%s\">WooCommerce &gt; 放棄されたカート</a> で確認できます。"
+
+#: includes/class-settings.php:46
+msgid "Enable"
+msgstr "有効化"
+
+#: includes/class-settings.php:47
+msgid "Capture carts and send reminders"
+msgstr "カートを保存してリマインダーを送信する"
+
+#: includes/class-settings.php:53
+msgid "Abandoned after"
+msgstr "放棄とみなすまでの時間"
+
+#: includes/class-settings.php:54
+msgid "minutes without activity"
+msgstr "分間操作がない場合"
+
+#: includes/class-settings.php:62
+msgid "Ignore roles"
+msgstr "除外する権限グループ"
+
+#: includes/class-settings.php:63
+msgid "Carts of users with these roles are never saved."
+msgstr "これらの権限グループのユーザーのカートは保存されません。"
+
+#: includes/class-settings.php:71
+msgid "Privacy notice"
+msgstr "プライバシーに関するお知らせ"
+
+#: includes/class-settings.php:72
+msgid "Show a notice under the checkout email field"
+msgstr "チェックアウトのメールアドレス欄の下にお知らせを表示する"
+
+#: includes/class-settings.php:78
+msgid "Notice text"
+msgstr "お知らせのテキスト"
+
+#: includes/class-settings.php:82
+msgid "Leave empty to use the default (translated) text."
+msgstr "空欄の場合はデフォルトの (翻訳済み) テキストを使用します。"
+
+#: includes/class-settings.php:92
+msgid "Each reminder is a WooCommerce email: edit its subject and text, or turn it off, under WooCommerce &gt; Settings &gt; Emails. Delays count from the moment the cart was abandoned."
+msgstr "各リマインダーは WooCommerce のメールです。件名や本文の編集、または無効化は WooCommerce &gt; 設定 &gt; メール で行えます。遅延時間はカートが放棄された時点から計算されます。"
+
+#: includes/class-settings.php:96
+msgid "Number of reminders"
+msgstr "リマインダーの数"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:113
+#, php-format
+msgid "Reminder %d: send after"
+msgstr "リマインダー %d: 送信タイミング"
+
+#. translators: %s: URL of the email settings
+#: includes/class-settings.php:115
+#, php-format
+msgid "minutes after the cart was abandoned (60 = 1 hour, 1440 = 1 day). <a href=\"%s\">Edit email</a>"
+msgstr "分後 (カート放棄時点から。60 = 1 時間、1440 = 1 日)。<a href=\"%s\">メールを編集</a>"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:124
+#, php-format
+msgid "Reminder %d: discount"
+msgstr "リマインダー %d: 割引"
+
+#: includes/class-settings.php:125
+msgid "% coupon (0 = no coupon)"
+msgstr "% のクーポン (0 = クーポンなし)"
+
+#: includes/class-settings.php:142
+msgid "Coupon validity"
+msgstr "クーポンの有効期間"
+
+#: includes/class-settings.php:143
+msgid "days. Coupons are single-use and limited to the shopper's email."
+msgstr "日間。クーポンは 1 回限り有効で、買い物客のメールアドレスでのみ使用できます。"
+
+#: includes/class-settings.php:151
+msgid "Restoring a cart"
+msgstr "カートの復元"
+
+#: includes/class-settings.php:152
+msgid "Replace the items already in the shopper's cart (otherwise the saved items are added)"
+msgstr "買い物客のカートにある商品を置き換える (オフの場合は保存された商品を追加)"
+
+#: includes/class-settings.php:162
+msgid "Data"
+msgstr "データ"
+
+#: includes/class-settings.php:167
+msgid "Keep carts for"
+msgstr "カートの保存期間"
+
+#: includes/class-settings.php:168
+msgid "days, then delete them"
+msgstr "日後に削除"
+
+#. translators: 1: shopper email, 2: number of reminders sent
+#: templates/emails/lean-cart-recovery-recovered.php:26
+#: templates/emails/plain/lean-cart-recovery-recovered.php:21
+#, php-format
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s がカートのリマインダー %2$d 通の後に注文しました。"
+
+#. translators: %s: first name
+#: templates/emails/lean-cart-recovery-reminder.php:33
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr "%s 様"
+
+#: templates/emails/lean-cart-recovery-reminder.php:35
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+msgid "Hi,"
+msgstr "お客様"
+
+#: templates/emails/lean-cart-recovery-reminder.php:39
+#: templates/emails/plain/lean-cart-recovery-reminder.php:27
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "カートに商品が残っています。商品はお取り置きしていますので、ワンクリックでご注文を完了できます。"
+
+#. translators: 1: discount, e.g. 10%, 2: coupon code
+#: templates/emails/lean-cart-recovery-reminder.php:72
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "今すぐご注文を完了すると、クーポンコード %2$s で %1$s オフになります。下のボタンからご注文いただくと、クーポンは自動的に適用されます。"
+
+#: templates/emails/lean-cart-recovery-reminder.php:78
+#: templates/emails/plain/lean-cart-recovery-reminder.php:36
+msgid "Complete your order"
+msgstr "注文を完了する"
+
+#. translators: %s: unsubscribe link
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#, php-format
+msgid "Do not want these reminders? %s"
+msgstr "リマインダーが不要な場合はこちら: %s"
+
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#: templates/emails/plain/lean-cart-recovery-reminder.php:40
+msgid "Unsubscribe"
+msgstr "配信停止"
+
+#. translators: 1: discount, 2: coupon code
+#: templates/emails/plain/lean-cart-recovery-reminder.php:34
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "今すぐご注文を完了すると、クーポンコード %2$s で %1$s オフになります。下のリンクからご注文いただくと、クーポンは自動的に適用されます。"

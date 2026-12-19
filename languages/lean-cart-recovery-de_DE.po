@@ -1,0 +1,529 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: lean-cart-recovery\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-cart-recovery.php:3
+#: includes/class-privacy.php:139
+msgid "Lean Cart Recovery"
+msgstr "Lean Cart Recovery"
+
+#. Plugin URI of the plugin
+#: lean-cart-recovery.php:4
+msgid "https://github.com/erikkubica/lean-cart-recovery"
+msgstr "https://github.com/erikkubica/lean-cart-recovery"
+
+#. Description of the plugin
+#: lean-cart-recovery.php:5
+msgid "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click."
+msgstr "Schlanke Wiederherstellung abgebrochener Warenkörbe für WooCommerce: erfasst Warenkörbe an der Kasse, versendet Erinnerungs-E-Mails über WooCommerce und stellt Warenkörbe mit einem Klick wieder her."
+
+#. Author of the plugin
+#: lean-cart-recovery.php:12
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:39
+msgid "Open"
+msgstr "Offen"
+
+#: includes/class-admin.php:40
+#: includes/class-admin.php:199
+msgid "Abandoned"
+msgstr "Abgebrochen"
+
+#: includes/class-admin.php:41
+msgid "Recovered"
+msgstr "Wiederhergestellt"
+
+#: includes/class-admin.php:42
+msgid "Ordered"
+msgstr "Bestellt"
+
+#: includes/class-admin.php:43
+#: includes/class-admin.php:192
+msgid "Unsubscribed"
+msgstr "Abgemeldet"
+
+#: includes/class-admin.php:44
+#: includes/class-admin.php:193
+msgid "Expired"
+msgstr "Abgelaufen"
+
+#: includes/class-admin.php:55
+#: includes/class-admin.php:116
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-admin.php:63
+#: includes/class-admin.php:115
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+#: includes/class-privacy.php:77
+#: includes/class-settings.php:39
+msgid "Abandoned carts"
+msgstr "Abgebrochene Warenkörbe"
+
+#. translators: %d: number of carts
+#: includes/class-admin.php:119
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] "%d Warenkorb gelöscht."
+msgstr[1] "%d Warenkörbe gelöscht."
+
+#. translators: 1: abandoned count, 2: recovered count, 3: revenue
+#: includes/class-admin.php:124
+#, php-format
+msgid "Last 30 days: <strong>%1$d</strong> abandoned, <strong>%2$d</strong> recovered, <strong>%3$s</strong> recovered revenue."
+msgstr "Letzte 30 Tage: <strong>%1$d</strong> abgebrochen, <strong>%2$d</strong> wiederhergestellt, <strong>%3$s</strong> wiederhergestellter Umsatz."
+
+#: includes/class-admin.php:135
+msgid "Search email"
+msgstr "E-Mail suchen"
+
+#. translators: %d: cart id
+#: includes/class-admin.php:150
+#, php-format
+msgid "Abandoned cart #%d"
+msgstr "Abgebrochener Warenkorb #%d"
+
+#: includes/class-admin.php:151
+msgid "All carts"
+msgstr "Alle Warenkörbe"
+
+#: includes/class-admin.php:153
+msgid "Cart not found."
+msgstr "Warenkorb nicht gefunden."
+
+#: includes/class-admin.php:158
+#: includes/class-list-table.php:37
+#: includes/class-privacy.php:81
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/class-admin.php:159
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr "Name"
+
+#: includes/class-admin.php:160
+#: includes/class-privacy.php:89
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/class-admin.php:161
+#: includes/class-list-table.php:40
+#: includes/class-privacy.php:101
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin.php:162
+#: includes/class-admin.php:172
+#: includes/class-privacy.php:97
+#: templates/emails/lean-cart-recovery-reminder.php:62
+#: templates/emails/plain/lean-cart-recovery-reminder.php:31
+msgid "Total"
+msgstr "Gesamtsumme"
+
+#: includes/class-admin.php:163
+msgid "Language"
+msgstr "Sprache"
+
+#: includes/class-admin.php:164
+#: includes/class-list-table.php:41
+#: includes/class-settings.php:90
+msgid "Reminders"
+msgstr "Erinnerungen"
+
+#: includes/class-admin.php:165
+#: includes/class-list-table.php:43
+msgid "Order"
+msgstr "Bestellung"
+
+#: includes/class-admin.php:171
+#: includes/class-list-table.php:39
+#: includes/class-privacy.php:93
+msgid "Items"
+msgstr "Artikel"
+
+#: includes/class-admin.php:172
+msgid "Product"
+msgstr "Produkt"
+
+#: includes/class-admin.php:172
+msgid "Quantity"
+msgstr "Menge"
+
+#: includes/class-admin.php:177
+msgid "Timeline"
+msgstr "Verlauf"
+
+#: includes/class-admin.php:179
+msgid "Cart captured"
+msgstr "Warenkorb erfasst"
+
+#: includes/class-admin.php:180
+msgid "Shopper came back"
+msgstr "Kunde ist zurückgekehrt"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:182
+#, php-format
+msgid "Reminder %s sent"
+msgstr "Erinnerung %s gesendet"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:184
+#, php-format
+msgid "Reminder %s failed to send"
+msgstr "Erinnerung %s konnte nicht gesendet werden"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:186
+#, php-format
+msgid "Reminder %s skipped (email disabled)"
+msgstr "Erinnerung %s übersprungen (E-Mail deaktiviert)"
+
+#: includes/class-admin.php:187
+msgid "Recovery link opened"
+msgstr "Wiederherstellungslink geöffnet"
+
+#. translators: %s: order id
+#: includes/class-admin.php:189
+#, php-format
+msgid "Recovered by order #%s"
+msgstr "Wiederhergestellt durch Bestellung #%s"
+
+#. translators: %s: order id
+#: includes/class-admin.php:191
+#, php-format
+msgid "Ordered before any reminder (order #%s)"
+msgstr "Vor jeder Erinnerung bestellt (Bestellung #%s)"
+
+#: includes/class-admin.php:194
+msgid "Cart emptied"
+msgstr "Warenkorb geleert"
+
+#: includes/class-admin.php:213
+msgid "Coupons:"
+msgstr "Gutscheine:"
+
+#: includes/class-capture.php:103
+#: includes/class-settings.php:81
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "Wir speichern deine E-Mail-Adresse und deinen Warenkorb, damit wir dich erinnern können, falls du deine Bestellung nicht abschließt."
+
+#: includes/class-capture.php:365
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "Dieser Warenkorb-Link ist abgelaufen. Dein Warenkorb wurde möglicherweise bereits bestellt oder entfernt."
+
+#: includes/class-capture.php:435
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "Du wurdest abgemeldet. Wir senden dir keine weiteren Warenkorb-Erinnerungen mehr."
+
+#: includes/class-capture.php:437
+msgid "This unsubscribe link is not valid."
+msgstr "Dieser Abmeldelink ist ungültig."
+
+#: includes/class-email-recovered.php:29
+msgid "Recovered cart"
+msgstr "Wiederhergestellter Warenkorb"
+
+#: includes/class-email-recovered.php:30
+msgid "Sent to the store when a shopper orders after a cart reminder."
+msgstr "Wird an den Shop gesendet, wenn ein Kunde nach einer Warenkorb-Erinnerung bestellt."
+
+#: includes/class-email-recovered.php:48
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: Abgebrochener Warenkorb wiederhergestellt, Bestellung #{order_number}"
+
+#: includes/class-email-recovered.php:57
+msgid "Abandoned cart recovered"
+msgstr "Abgebrochener Warenkorb wiederhergestellt"
+
+#: includes/class-email-recovered.php:123
+msgid "Recipient(s)"
+msgstr "Empfänger"
+
+#. translators: %s: admin email
+#: includes/class-email-recovered.php:126
+#, php-format
+msgid "Enter recipients (comma separated). Defaults to %s."
+msgstr "Empfänger eingeben (durch Kommas getrennt). Standard: %s."
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:45
+#, php-format
+msgid "Abandoned cart reminder %d"
+msgstr "Erinnerung an abgebrochenen Warenkorb %d"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:47
+#, php-format
+msgid "Reminder %d sent to shoppers who left items in their cart. Timing and discount are set under WooCommerce > Settings > Cart recovery."
+msgstr "Erinnerung %d wird an Kunden gesendet, die Artikel in ihrem Warenkorb zurückgelassen haben. Zeitpunkt und Rabatt legst du unter WooCommerce > Einstellungen > Warenkorb-Wiederherstellung fest."
+
+#: includes/class-email-reminder.php:66
+msgid "Did you forget something?"
+msgstr "Hast du etwas vergessen?"
+
+#: includes/class-email-reminder.php:67
+msgid "Your cart is still waiting for you"
+msgstr "Dein Warenkorb wartet noch auf dich"
+
+#: includes/class-email-reminder.php:68
+msgid "Last reminder: your cart"
+msgstr "Letzte Erinnerung: dein Warenkorb"
+
+#: includes/class-email-reminder.php:80
+msgid "You left something in your cart"
+msgstr "Du hast etwas in deinem Warenkorb vergessen"
+
+#: includes/class-email-reminder.php:81
+msgid "Still thinking it over?"
+msgstr "Noch am Überlegen?"
+
+#: includes/class-email-reminder.php:82
+msgid "Your cart will not wait forever"
+msgstr "Dein Warenkorb wartet nicht ewig"
+
+#: includes/class-email-reminder.php:93
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "Fragen zu einem Produkt oder zur Lieferung? Antworte einfach auf diese E-Mail."
+
+#. translators: %s: placeholder list
+#: includes/class-email-reminder.php:188
+#, php-format
+msgid "Available placeholders: %s"
+msgstr "Verfügbare Platzhalter: %s"
+
+#: includes/class-list-table.php:38
+msgid "Cart total"
+msgstr "Warenkorbsumme"
+
+#: includes/class-list-table.php:42
+msgid "Last activity"
+msgstr "Letzte Aktivität"
+
+#: includes/class-list-table.php:66
+#: includes/class-list-table.php:161
+msgid "Delete"
+msgstr "Löschen"
+
+#: includes/class-list-table.php:79
+msgid "All"
+msgstr "Alle"
+
+#: includes/class-list-table.php:160
+msgid "View"
+msgstr "Ansehen"
+
+#. translators: %s: human time difference
+#: includes/class-list-table.php:187
+#, php-format
+msgid "%s ago"
+msgstr "vor %s"
+
+#: includes/class-list-table.php:198
+msgid "No carts captured yet."
+msgstr "Bisher wurden keine Warenkörbe erfasst."
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:571
+#, php-format
+msgid "Abandoned cart #%d reminder"
+msgstr "Erinnerung zu abgebrochenem Warenkorb #%d"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:798
+#, php-format
+msgid "Recovered abandoned cart #%d."
+msgstr "Abgebrochener Warenkorb #%d wiederhergestellt."
+
+#: includes/class-privacy.php:105
+msgid "Created"
+msgstr "Erstellt"
+
+#: includes/class-privacy.php:140
+msgid "When you enter your email address on the checkout page, we save it together with the contents of your cart (and your name and phone number, if entered) so we can remind you by email if you do not finish your order. Every reminder contains a link to stop further reminders. This data is deleted once it is no longer needed, at the latest after the retention period set by the store."
+msgstr "Wenn du auf der Kassenseite deine E-Mail-Adresse eingibst, speichern wir sie zusammen mit dem Inhalt deines Warenkorbs (sowie deinem Namen und deiner Telefonnummer, falls angegeben), damit wir dich per E-Mail erinnern können, falls du deine Bestellung nicht abschließt. Jede Erinnerung enthält einen Link, mit dem du weitere Erinnerungen abbestellen kannst. Diese Daten werden gelöscht, sobald sie nicht mehr benötigt werden, spätestens nach der vom Shop festgelegten Aufbewahrungsfrist."
+
+#: includes/class-settings.php:22
+msgid "Cart recovery"
+msgstr "Warenkorb-Wiederherstellung"
+
+#. translators: %s: URL of the abandoned carts list
+#: includes/class-settings.php:42
+#, php-format
+msgid "Carts are saved once a shopper enters a valid email on the checkout page (logged-in customers automatically). See them under <a href=\"%s\">WooCommerce &gt; Abandoned carts</a>."
+msgstr "Warenkörbe werden gespeichert, sobald ein Kunde auf der Kassenseite eine gültige E-Mail-Adresse eingibt (bei angemeldeten Kunden automatisch). Du findest sie unter <a href=\"%s\">WooCommerce &gt; Abgebrochene Warenkörbe</a>."
+
+#: includes/class-settings.php:46
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: includes/class-settings.php:47
+msgid "Capture carts and send reminders"
+msgstr "Warenkörbe erfassen und Erinnerungen senden"
+
+#: includes/class-settings.php:53
+msgid "Abandoned after"
+msgstr "Abgebrochen nach"
+
+#: includes/class-settings.php:54
+msgid "minutes without activity"
+msgstr "Minuten ohne Aktivität"
+
+#: includes/class-settings.php:62
+msgid "Ignore roles"
+msgstr "Rollen ignorieren"
+
+#: includes/class-settings.php:63
+msgid "Carts of users with these roles are never saved."
+msgstr "Warenkörbe von Benutzern mit diesen Rollen werden nie gespeichert."
+
+#: includes/class-settings.php:71
+msgid "Privacy notice"
+msgstr "Datenschutzhinweis"
+
+#: includes/class-settings.php:72
+msgid "Show a notice under the checkout email field"
+msgstr "Hinweis unter dem E-Mail-Feld an der Kasse anzeigen"
+
+#: includes/class-settings.php:78
+msgid "Notice text"
+msgstr "Hinweistext"
+
+#: includes/class-settings.php:82
+msgid "Leave empty to use the default (translated) text."
+msgstr "Leer lassen, um den (übersetzten) Standardtext zu verwenden."
+
+#: includes/class-settings.php:92
+msgid "Each reminder is a WooCommerce email: edit its subject and text, or turn it off, under WooCommerce &gt; Settings &gt; Emails. Delays count from the moment the cart was abandoned."
+msgstr "Jede Erinnerung ist eine WooCommerce-E-Mail: Betreff und Text bearbeitest oder deaktivierst du unter WooCommerce &gt; Einstellungen &gt; E-Mails. Die Verzögerungen zählen ab dem Zeitpunkt, an dem der Warenkorb abgebrochen wurde."
+
+#: includes/class-settings.php:96
+msgid "Number of reminders"
+msgstr "Anzahl der Erinnerungen"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:113
+#, php-format
+msgid "Reminder %d: send after"
+msgstr "Erinnerung %d: senden nach"
+
+#. translators: %s: URL of the email settings
+#: includes/class-settings.php:115
+#, php-format
+msgid "minutes after the cart was abandoned (60 = 1 hour, 1440 = 1 day). <a href=\"%s\">Edit email</a>"
+msgstr "Minuten nach dem Abbruch des Warenkorbs (60 = 1 Stunde, 1440 = 1 Tag). <a href=\"%s\">E-Mail bearbeiten</a>"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:124
+#, php-format
+msgid "Reminder %d: discount"
+msgstr "Erinnerung %d: Rabatt"
+
+#: includes/class-settings.php:125
+msgid "% coupon (0 = no coupon)"
+msgstr "% Rabatt per Gutschein (0 = kein Gutschein)"
+
+#: includes/class-settings.php:142
+msgid "Coupon validity"
+msgstr "Gültigkeit des Gutscheins"
+
+#: includes/class-settings.php:143
+msgid "days. Coupons are single-use and limited to the shopper's email."
+msgstr "Tage. Gutscheine sind nur einmal verwendbar und auf die E-Mail-Adresse des Kunden beschränkt."
+
+#: includes/class-settings.php:151
+msgid "Restoring a cart"
+msgstr "Wiederherstellen eines Warenkorbs"
+
+#: includes/class-settings.php:152
+msgid "Replace the items already in the shopper's cart (otherwise the saved items are added)"
+msgstr "Artikel, die sich bereits im Warenkorb des Kunden befinden, ersetzen (andernfalls werden die gespeicherten Artikel hinzugefügt)"
+
+#: includes/class-settings.php:162
+msgid "Data"
+msgstr "Daten"
+
+#: includes/class-settings.php:167
+msgid "Keep carts for"
+msgstr "Warenkörbe aufbewahren für"
+
+#: includes/class-settings.php:168
+msgid "days, then delete them"
+msgstr "Tage, danach löschen"
+
+#. translators: 1: shopper email, 2: number of reminders sent
+#: templates/emails/lean-cart-recovery-recovered.php:26
+#: templates/emails/plain/lean-cart-recovery-recovered.php:21
+#, php-format
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s hat nach %2$d Warenkorb-Erinnerung(en) eine Bestellung aufgegeben."
+
+#. translators: %s: first name
+#: templates/emails/lean-cart-recovery-reminder.php:33
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr "Hallo %s,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:35
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+msgid "Hi,"
+msgstr "Hallo,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:39
+#: templates/emails/plain/lean-cart-recovery-reminder.php:27
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "du hast diese Artikel in deinem Warenkorb gelassen. Wir haben sie für dich aufbewahrt, sodass du deine Bestellung mit einem Klick abschließen kannst."
+
+#. translators: 1: discount, e.g. 10%, 2: coupon code
+#: templates/emails/lean-cart-recovery-reminder.php:72
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "Schließe deine Bestellung jetzt ab und erhalte %1$s Rabatt mit dem Code %2$s. Er wird automatisch angewendet, wenn du den Button unten verwendest."
+
+#: templates/emails/lean-cart-recovery-reminder.php:78
+#: templates/emails/plain/lean-cart-recovery-reminder.php:36
+msgid "Complete your order"
+msgstr "Bestellung abschließen"
+
+#. translators: %s: unsubscribe link
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#, php-format
+msgid "Do not want these reminders? %s"
+msgstr "Du möchtest diese Erinnerungen nicht mehr erhalten? %s"
+
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#: templates/emails/plain/lean-cart-recovery-reminder.php:40
+msgid "Unsubscribe"
+msgstr "Abmelden"
+
+#. translators: 1: discount, 2: coupon code
+#: templates/emails/plain/lean-cart-recovery-reminder.php:34
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "Schließe deine Bestellung jetzt ab und erhalte %1$s Rabatt mit dem Code %2$s. Er wird automatisch angewendet, wenn du den Link unten verwendest."

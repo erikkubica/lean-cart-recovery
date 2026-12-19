@@ -3,7 +3,7 @@
  * Plugin Name:          Lean Cart Recovery
  * Plugin URI:           https://github.com/erikkubica/lean-cart-recovery
  * Description:          Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click.
- * Version:              1.0.0
+ * Version:              1.1.0
  * Requires at least:    6.4
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LEAN_CART_RECOVERY_VERSION', '1.0.0' );
+define( 'LEAN_CART_RECOVERY_VERSION', '1.1.0' );
 define( 'LEAN_CART_RECOVERY_FILE', __FILE__ );
 define( 'LEAN_CART_RECOVERY_DIR', plugin_dir_path( __FILE__ ) );
 

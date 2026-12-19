@@ -1,0 +1,528 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Indonesian\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: lean-cart-recovery\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-cart-recovery.php:3
+#: includes/class-privacy.php:139
+msgid "Lean Cart Recovery"
+msgstr "Lean Cart Recovery"
+
+#. Plugin URI of the plugin
+#: lean-cart-recovery.php:4
+msgid "https://github.com/erikkubica/lean-cart-recovery"
+msgstr "https://github.com/erikkubica/lean-cart-recovery"
+
+#. Description of the plugin
+#: lean-cart-recovery.php:5
+msgid "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click."
+msgstr "Pemulihan keranjang yang ditinggalkan yang ringan untuk WooCommerce: menyimpan keranjang saat checkout, mengirim email pengingat melalui WooCommerce, dan memulihkan keranjang dengan sekali klik."
+
+#. Author of the plugin
+#: lean-cart-recovery.php:12
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:39
+msgid "Open"
+msgstr "Aktif"
+
+#: includes/class-admin.php:40
+#: includes/class-admin.php:199
+msgid "Abandoned"
+msgstr "Ditinggalkan"
+
+#: includes/class-admin.php:41
+msgid "Recovered"
+msgstr "Dipulihkan"
+
+#: includes/class-admin.php:42
+msgid "Ordered"
+msgstr "Dipesan"
+
+#: includes/class-admin.php:43
+#: includes/class-admin.php:192
+msgid "Unsubscribed"
+msgstr "Berhenti berlangganan"
+
+#: includes/class-admin.php:44
+#: includes/class-admin.php:193
+msgid "Expired"
+msgstr "Kedaluwarsa"
+
+#: includes/class-admin.php:55
+#: includes/class-admin.php:116
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: includes/class-admin.php:63
+#: includes/class-admin.php:115
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+#: includes/class-privacy.php:77
+#: includes/class-settings.php:39
+msgid "Abandoned carts"
+msgstr "Keranjang yang ditinggalkan"
+
+#. translators: %d: number of carts
+#: includes/class-admin.php:119
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] "%d keranjang dihapus."
+
+#. translators: 1: abandoned count, 2: recovered count, 3: revenue
+#: includes/class-admin.php:124
+#, php-format
+msgid "Last 30 days: <strong>%1$d</strong> abandoned, <strong>%2$d</strong> recovered, <strong>%3$s</strong> recovered revenue."
+msgstr "30 hari terakhir: <strong>%1$d</strong> ditinggalkan, <strong>%2$d</strong> dipulihkan, <strong>%3$s</strong> pendapatan yang dipulihkan."
+
+#: includes/class-admin.php:135
+msgid "Search email"
+msgstr "Cari email"
+
+#. translators: %d: cart id
+#: includes/class-admin.php:150
+#, php-format
+msgid "Abandoned cart #%d"
+msgstr "Keranjang yang ditinggalkan #%d"
+
+#: includes/class-admin.php:151
+msgid "All carts"
+msgstr "Semua keranjang"
+
+#: includes/class-admin.php:153
+msgid "Cart not found."
+msgstr "Keranjang tidak ditemukan."
+
+#: includes/class-admin.php:158
+#: includes/class-list-table.php:37
+#: includes/class-privacy.php:81
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-admin.php:159
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr "Nama"
+
+#: includes/class-admin.php:160
+#: includes/class-privacy.php:89
+msgid "Phone"
+msgstr "Telepon"
+
+#: includes/class-admin.php:161
+#: includes/class-list-table.php:40
+#: includes/class-privacy.php:101
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin.php:162
+#: includes/class-admin.php:172
+#: includes/class-privacy.php:97
+#: templates/emails/lean-cart-recovery-reminder.php:62
+#: templates/emails/plain/lean-cart-recovery-reminder.php:31
+msgid "Total"
+msgstr "Total"
+
+#: includes/class-admin.php:163
+msgid "Language"
+msgstr "Bahasa"
+
+#: includes/class-admin.php:164
+#: includes/class-list-table.php:41
+#: includes/class-settings.php:90
+msgid "Reminders"
+msgstr "Pengingat"
+
+#: includes/class-admin.php:165
+#: includes/class-list-table.php:43
+msgid "Order"
+msgstr "Pesanan"
+
+#: includes/class-admin.php:171
+#: includes/class-list-table.php:39
+#: includes/class-privacy.php:93
+msgid "Items"
+msgstr "Item"
+
+#: includes/class-admin.php:172
+msgid "Product"
+msgstr "Produk"
+
+#: includes/class-admin.php:172
+msgid "Quantity"
+msgstr "Jumlah"
+
+#: includes/class-admin.php:177
+msgid "Timeline"
+msgstr "Linimasa"
+
+#: includes/class-admin.php:179
+msgid "Cart captured"
+msgstr "Keranjang disimpan"
+
+#: includes/class-admin.php:180
+msgid "Shopper came back"
+msgstr "Pembeli kembali"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:182
+#, php-format
+msgid "Reminder %s sent"
+msgstr "Pengingat %s terkirim"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:184
+#, php-format
+msgid "Reminder %s failed to send"
+msgstr "Pengingat %s gagal dikirim"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:186
+#, php-format
+msgid "Reminder %s skipped (email disabled)"
+msgstr "Pengingat %s dilewati (email dinonaktifkan)"
+
+#: includes/class-admin.php:187
+msgid "Recovery link opened"
+msgstr "Tautan pemulihan dibuka"
+
+#. translators: %s: order id
+#: includes/class-admin.php:189
+#, php-format
+msgid "Recovered by order #%s"
+msgstr "Dipulihkan melalui pesanan #%s"
+
+#. translators: %s: order id
+#: includes/class-admin.php:191
+#, php-format
+msgid "Ordered before any reminder (order #%s)"
+msgstr "Dipesan sebelum ada pengingat (pesanan #%s)"
+
+#: includes/class-admin.php:194
+msgid "Cart emptied"
+msgstr "Keranjang dikosongkan"
+
+#: includes/class-admin.php:213
+msgid "Coupons:"
+msgstr "Kupon:"
+
+#: includes/class-capture.php:103
+#: includes/class-settings.php:81
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "Kami menyimpan email dan keranjang Anda agar dapat mengingatkan Anda jika pesanan belum diselesaikan."
+
+#: includes/class-capture.php:365
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "Tautan keranjang ini sudah kedaluwarsa. Keranjang Anda mungkin sudah dipesan atau dihapus."
+
+#: includes/class-capture.php:435
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "Anda telah berhenti berlangganan. Kami tidak akan mengirimkan pengingat keranjang lagi."
+
+#: includes/class-capture.php:437
+msgid "This unsubscribe link is not valid."
+msgstr "Tautan berhenti berlangganan ini tidak valid."
+
+#: includes/class-email-recovered.php:29
+msgid "Recovered cart"
+msgstr "Keranjang dipulihkan"
+
+#: includes/class-email-recovered.php:30
+msgid "Sent to the store when a shopper orders after a cart reminder."
+msgstr "Dikirim ke toko saat pembeli memesan setelah menerima pengingat keranjang."
+
+#: includes/class-email-recovered.php:48
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: Keranjang yang ditinggalkan berhasil dipulihkan, pesanan #{order_number}"
+
+#: includes/class-email-recovered.php:57
+msgid "Abandoned cart recovered"
+msgstr "Keranjang yang ditinggalkan berhasil dipulihkan"
+
+#: includes/class-email-recovered.php:123
+msgid "Recipient(s)"
+msgstr "Penerima"
+
+#. translators: %s: admin email
+#: includes/class-email-recovered.php:126
+#, php-format
+msgid "Enter recipients (comma separated). Defaults to %s."
+msgstr "Masukkan penerima (pisahkan dengan koma). Bawaan: %s."
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:45
+#, php-format
+msgid "Abandoned cart reminder %d"
+msgstr "Pengingat keranjang yang ditinggalkan %d"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:47
+#, php-format
+msgid "Reminder %d sent to shoppers who left items in their cart. Timing and discount are set under WooCommerce > Settings > Cart recovery."
+msgstr "Pengingat %d dikirim ke pembeli yang meninggalkan produk di keranjangnya. Waktu pengiriman dan diskon diatur di WooCommerce > Pengaturan > Pemulihan keranjang."
+
+#: includes/class-email-reminder.php:66
+msgid "Did you forget something?"
+msgstr "Ada yang terlupa?"
+
+#: includes/class-email-reminder.php:67
+msgid "Your cart is still waiting for you"
+msgstr "Keranjang Anda masih menunggu"
+
+#: includes/class-email-reminder.php:68
+msgid "Last reminder: your cart"
+msgstr "Pengingat terakhir: keranjang Anda"
+
+#: includes/class-email-reminder.php:80
+msgid "You left something in your cart"
+msgstr "Ada produk yang tertinggal di keranjang Anda"
+
+#: includes/class-email-reminder.php:81
+msgid "Still thinking it over?"
+msgstr "Masih mempertimbangkan?"
+
+#: includes/class-email-reminder.php:82
+msgid "Your cart will not wait forever"
+msgstr "Keranjang Anda tidak akan menunggu selamanya"
+
+#: includes/class-email-reminder.php:93
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "Ada pertanyaan tentang produk atau pengiriman? Cukup balas email ini."
+
+#. translators: %s: placeholder list
+#: includes/class-email-reminder.php:188
+#, php-format
+msgid "Available placeholders: %s"
+msgstr "Placeholder yang tersedia: %s"
+
+#: includes/class-list-table.php:38
+msgid "Cart total"
+msgstr "Total keranjang"
+
+#: includes/class-list-table.php:42
+msgid "Last activity"
+msgstr "Aktivitas terakhir"
+
+#: includes/class-list-table.php:66
+#: includes/class-list-table.php:161
+msgid "Delete"
+msgstr "Hapus"
+
+#: includes/class-list-table.php:79
+msgid "All"
+msgstr "Semua"
+
+#: includes/class-list-table.php:160
+msgid "View"
+msgstr "Lihat"
+
+#. translators: %s: human time difference
+#: includes/class-list-table.php:187
+#, php-format
+msgid "%s ago"
+msgstr "%s yang lalu"
+
+#: includes/class-list-table.php:198
+msgid "No carts captured yet."
+msgstr "Belum ada keranjang yang disimpan."
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:571
+#, php-format
+msgid "Abandoned cart #%d reminder"
+msgstr "Pengingat keranjang yang ditinggalkan #%d"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:798
+#, php-format
+msgid "Recovered abandoned cart #%d."
+msgstr "Keranjang yang ditinggalkan #%d dipulihkan."
+
+#: includes/class-privacy.php:105
+msgid "Created"
+msgstr "Dibuat"
+
+#: includes/class-privacy.php:140
+msgid "When you enter your email address on the checkout page, we save it together with the contents of your cart (and your name and phone number, if entered) so we can remind you by email if you do not finish your order. Every reminder contains a link to stop further reminders. This data is deleted once it is no longer needed, at the latest after the retention period set by the store."
+msgstr "Saat Anda memasukkan alamat email di halaman checkout, kami menyimpannya bersama isi keranjang Anda (serta nama dan nomor telepon Anda, jika diisi) agar kami dapat mengingatkan Anda melalui email jika pesanan belum diselesaikan. Setiap pengingat berisi tautan untuk menghentikan pengingat berikutnya. Data ini dihapus setelah tidak diperlukan lagi, paling lambat setelah periode penyimpanan yang ditetapkan oleh toko."
+
+#: includes/class-settings.php:22
+msgid "Cart recovery"
+msgstr "Pemulihan keranjang"
+
+#. translators: %s: URL of the abandoned carts list
+#: includes/class-settings.php:42
+#, php-format
+msgid "Carts are saved once a shopper enters a valid email on the checkout page (logged-in customers automatically). See them under <a href=\"%s\">WooCommerce &gt; Abandoned carts</a>."
+msgstr "Keranjang disimpan setelah pembeli memasukkan email yang valid di halaman checkout (pelanggan yang sudah login disimpan secara otomatis). Lihat daftarnya di <a href=\"%s\">WooCommerce &gt; Keranjang yang ditinggalkan</a>."
+
+#: includes/class-settings.php:46
+msgid "Enable"
+msgstr "Aktifkan"
+
+#: includes/class-settings.php:47
+msgid "Capture carts and send reminders"
+msgstr "Simpan keranjang dan kirim pengingat"
+
+#: includes/class-settings.php:53
+msgid "Abandoned after"
+msgstr "Dianggap ditinggalkan setelah"
+
+#: includes/class-settings.php:54
+msgid "minutes without activity"
+msgstr "menit tanpa aktivitas"
+
+#: includes/class-settings.php:62
+msgid "Ignore roles"
+msgstr "Abaikan peran"
+
+#: includes/class-settings.php:63
+msgid "Carts of users with these roles are never saved."
+msgstr "Keranjang pengguna dengan peran ini tidak akan pernah disimpan."
+
+#: includes/class-settings.php:71
+msgid "Privacy notice"
+msgstr "Pemberitahuan privasi"
+
+#: includes/class-settings.php:72
+msgid "Show a notice under the checkout email field"
+msgstr "Tampilkan pemberitahuan di bawah kolom email pada halaman checkout"
+
+#: includes/class-settings.php:78
+msgid "Notice text"
+msgstr "Teks pemberitahuan"
+
+#: includes/class-settings.php:82
+msgid "Leave empty to use the default (translated) text."
+msgstr "Biarkan kosong untuk menggunakan teks bawaan (yang sudah diterjemahkan)."
+
+#: includes/class-settings.php:92
+msgid "Each reminder is a WooCommerce email: edit its subject and text, or turn it off, under WooCommerce &gt; Settings &gt; Emails. Delays count from the moment the cart was abandoned."
+msgstr "Setiap pengingat adalah email WooCommerce: ubah subjek dan teksnya, atau nonaktifkan, di WooCommerce &gt; Pengaturan &gt; Email. Jeda waktu dihitung sejak keranjang ditinggalkan."
+
+#: includes/class-settings.php:96
+msgid "Number of reminders"
+msgstr "Jumlah pengingat"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:113
+#, php-format
+msgid "Reminder %d: send after"
+msgstr "Pengingat %d: kirim setelah"
+
+#. translators: %s: URL of the email settings
+#: includes/class-settings.php:115
+#, php-format
+msgid "minutes after the cart was abandoned (60 = 1 hour, 1440 = 1 day). <a href=\"%s\">Edit email</a>"
+msgstr "menit setelah keranjang ditinggalkan (60 = 1 jam, 1440 = 1 hari). <a href=\"%s\">Ubah email</a>"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:124
+#, php-format
+msgid "Reminder %d: discount"
+msgstr "Pengingat %d: diskon"
+
+#: includes/class-settings.php:125
+msgid "% coupon (0 = no coupon)"
+msgstr "% diskon melalui kupon (0 = tanpa kupon)"
+
+#: includes/class-settings.php:142
+msgid "Coupon validity"
+msgstr "Masa berlaku kupon"
+
+#: includes/class-settings.php:143
+msgid "days. Coupons are single-use and limited to the shopper's email."
+msgstr "hari. Kupon hanya dapat digunakan sekali dan terbatas untuk email pembeli."
+
+#: includes/class-settings.php:151
+msgid "Restoring a cart"
+msgstr "Memulihkan keranjang"
+
+#: includes/class-settings.php:152
+msgid "Replace the items already in the shopper's cart (otherwise the saved items are added)"
+msgstr "Ganti produk yang sudah ada di keranjang pembeli (jika tidak, produk yang disimpan akan ditambahkan)"
+
+#: includes/class-settings.php:162
+msgid "Data"
+msgstr "Data"
+
+#: includes/class-settings.php:167
+msgid "Keep carts for"
+msgstr "Simpan keranjang selama"
+
+#: includes/class-settings.php:168
+msgid "days, then delete them"
+msgstr "hari, lalu hapus"
+
+#. translators: 1: shopper email, 2: number of reminders sent
+#: templates/emails/lean-cart-recovery-recovered.php:26
+#: templates/emails/plain/lean-cart-recovery-recovered.php:21
+#, php-format
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s melakukan pemesanan setelah %2$d pengingat keranjang."
+
+#. translators: %s: first name
+#: templates/emails/lean-cart-recovery-reminder.php:33
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr "Halo %s,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:35
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+msgid "Hi,"
+msgstr "Halo,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:39
+#: templates/emails/plain/lean-cart-recovery-reminder.php:27
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "Anda masih meninggalkan produk ini di keranjang. Kami sudah menyimpannya untuk Anda, jadi pesanan bisa diselesaikan dengan sekali klik."
+
+#. translators: 1: discount, e.g. 10%, 2: coupon code
+#: templates/emails/lean-cart-recovery-reminder.php:72
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "Selesaikan pesanan Anda sekarang dan dapatkan diskon %1$s dengan kode %2$s. Kode akan diterapkan secara otomatis saat Anda menggunakan tombol di bawah ini."
+
+#: templates/emails/lean-cart-recovery-reminder.php:78
+#: templates/emails/plain/lean-cart-recovery-reminder.php:36
+msgid "Complete your order"
+msgstr "Selesaikan pesanan Anda"
+
+#. translators: %s: unsubscribe link
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#, php-format
+msgid "Do not want these reminders? %s"
+msgstr "Tidak ingin menerima pengingat ini? %s"
+
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#: templates/emails/plain/lean-cart-recovery-reminder.php:40
+msgid "Unsubscribe"
+msgstr "Berhenti berlangganan"
+
+#. translators: 1: discount, 2: coupon code
+#: templates/emails/plain/lean-cart-recovery-reminder.php:34
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "Selesaikan pesanan Anda sekarang dan dapatkan diskon %1$s dengan kode %2$s. Kode akan diterapkan secara otomatis saat Anda menggunakan tautan di bawah ini."

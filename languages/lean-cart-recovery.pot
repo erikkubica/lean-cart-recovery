@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Erik Kubica
+# Copyright (C) 2026 Erik Kubica NetLime
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-19T17:51:41+01:00\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
 "Project-Id-Version: Lean Cart Recovery 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
 "X-Domain: lean-cart-recovery\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: lean-cart-recovery.php:4
-msgid "https://wordpress.org/plugins/lean-cart-recovery/"
+msgid "https://github.com/erikkubica/lean-cart-recovery"
 msgstr ""
 
 #. Description of the plugin
@@ -33,6 +33,11 @@ msgstr ""
 #. Author of the plugin
 #: lean-cart-recovery.php:12
 msgid "Erik Kubica NetLime"
+msgstr ""
+
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
 msgstr ""
 
 #: includes/class-admin.php:39

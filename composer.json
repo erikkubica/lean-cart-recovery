@@ -2,7 +2,7 @@
     "name": "erikkubica/lean-cart-recovery",
     "description": "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click.",
     "type": "wordpress-plugin",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "GPL-2.0-or-later",
     "authors": [
         {

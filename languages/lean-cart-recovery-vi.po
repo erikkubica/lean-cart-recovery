@@ -1,0 +1,528 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: lean-cart-recovery\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-cart-recovery.php:3
+#: includes/class-privacy.php:139
+msgid "Lean Cart Recovery"
+msgstr "Lean Cart Recovery"
+
+#. Plugin URI of the plugin
+#: lean-cart-recovery.php:4
+msgid "https://github.com/erikkubica/lean-cart-recovery"
+msgstr "https://github.com/erikkubica/lean-cart-recovery"
+
+#. Description of the plugin
+#: lean-cart-recovery.php:5
+msgid "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click."
+msgstr "Plugin khôi phục giỏ hàng bị bỏ quên gọn nhẹ cho WooCommerce: lưu giỏ hàng tại trang thanh toán, gửi email nhắc nhở qua WooCommerce và khôi phục giỏ hàng chỉ với một cú nhấp."
+
+#. Author of the plugin
+#: lean-cart-recovery.php:12
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:39
+msgid "Open"
+msgstr "Đang mở"
+
+#: includes/class-admin.php:40
+#: includes/class-admin.php:199
+msgid "Abandoned"
+msgstr "Bị bỏ quên"
+
+#: includes/class-admin.php:41
+msgid "Recovered"
+msgstr "Đã khôi phục"
+
+#: includes/class-admin.php:42
+msgid "Ordered"
+msgstr "Đã đặt hàng"
+
+#: includes/class-admin.php:43
+#: includes/class-admin.php:192
+msgid "Unsubscribed"
+msgstr "Đã hủy đăng ký"
+
+#: includes/class-admin.php:44
+#: includes/class-admin.php:193
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+#: includes/class-admin.php:55
+#: includes/class-admin.php:116
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-admin.php:63
+#: includes/class-admin.php:115
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+#: includes/class-privacy.php:77
+#: includes/class-settings.php:39
+msgid "Abandoned carts"
+msgstr "Giỏ hàng bị bỏ quên"
+
+#. translators: %d: number of carts
+#: includes/class-admin.php:119
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] "Đã xóa %d giỏ hàng."
+
+#. translators: 1: abandoned count, 2: recovered count, 3: revenue
+#: includes/class-admin.php:124
+#, php-format
+msgid "Last 30 days: <strong>%1$d</strong> abandoned, <strong>%2$d</strong> recovered, <strong>%3$s</strong> recovered revenue."
+msgstr "30 ngày qua: <strong>%1$d</strong> bị bỏ quên, <strong>%2$d</strong> đã khôi phục, <strong>%3$s</strong> doanh thu khôi phục."
+
+#: includes/class-admin.php:135
+msgid "Search email"
+msgstr "Tìm theo email"
+
+#. translators: %d: cart id
+#: includes/class-admin.php:150
+#, php-format
+msgid "Abandoned cart #%d"
+msgstr "Giỏ hàng bị bỏ quên #%d"
+
+#: includes/class-admin.php:151
+msgid "All carts"
+msgstr "Tất cả giỏ hàng"
+
+#: includes/class-admin.php:153
+msgid "Cart not found."
+msgstr "Không tìm thấy giỏ hàng."
+
+#: includes/class-admin.php:158
+#: includes/class-list-table.php:37
+#: includes/class-privacy.php:81
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-admin.php:159
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr "Tên"
+
+#: includes/class-admin.php:160
+#: includes/class-privacy.php:89
+msgid "Phone"
+msgstr "Số điện thoại"
+
+#: includes/class-admin.php:161
+#: includes/class-list-table.php:40
+#: includes/class-privacy.php:101
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/class-admin.php:162
+#: includes/class-admin.php:172
+#: includes/class-privacy.php:97
+#: templates/emails/lean-cart-recovery-reminder.php:62
+#: templates/emails/plain/lean-cart-recovery-reminder.php:31
+msgid "Total"
+msgstr "Tổng cộng"
+
+#: includes/class-admin.php:163
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: includes/class-admin.php:164
+#: includes/class-list-table.php:41
+#: includes/class-settings.php:90
+msgid "Reminders"
+msgstr "Nhắc nhở"
+
+#: includes/class-admin.php:165
+#: includes/class-list-table.php:43
+msgid "Order"
+msgstr "Đơn hàng"
+
+#: includes/class-admin.php:171
+#: includes/class-list-table.php:39
+#: includes/class-privacy.php:93
+msgid "Items"
+msgstr "Sản phẩm"
+
+#: includes/class-admin.php:172
+msgid "Product"
+msgstr "Sản phẩm"
+
+#: includes/class-admin.php:172
+msgid "Quantity"
+msgstr "Số lượng"
+
+#: includes/class-admin.php:177
+msgid "Timeline"
+msgstr "Dòng thời gian"
+
+#: includes/class-admin.php:179
+msgid "Cart captured"
+msgstr "Đã lưu giỏ hàng"
+
+#: includes/class-admin.php:180
+msgid "Shopper came back"
+msgstr "Khách hàng đã quay lại"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:182
+#, php-format
+msgid "Reminder %s sent"
+msgstr "Đã gửi nhắc nhở %s"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:184
+#, php-format
+msgid "Reminder %s failed to send"
+msgstr "Gửi nhắc nhở %s thất bại"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:186
+#, php-format
+msgid "Reminder %s skipped (email disabled)"
+msgstr "Đã bỏ qua nhắc nhở %s (email bị tắt)"
+
+#: includes/class-admin.php:187
+msgid "Recovery link opened"
+msgstr "Đã mở liên kết khôi phục"
+
+#. translators: %s: order id
+#: includes/class-admin.php:189
+#, php-format
+msgid "Recovered by order #%s"
+msgstr "Đã khôi phục qua đơn hàng #%s"
+
+#. translators: %s: order id
+#: includes/class-admin.php:191
+#, php-format
+msgid "Ordered before any reminder (order #%s)"
+msgstr "Đã đặt hàng trước khi có nhắc nhở (đơn hàng #%s)"
+
+#: includes/class-admin.php:194
+msgid "Cart emptied"
+msgstr "Giỏ hàng đã được làm trống"
+
+#: includes/class-admin.php:213
+msgid "Coupons:"
+msgstr "Mã ưu đãi:"
+
+#: includes/class-capture.php:103
+#: includes/class-settings.php:81
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "Chúng tôi lưu email và giỏ hàng của bạn để có thể nhắc bạn nếu bạn chưa hoàn tất đơn hàng."
+
+#: includes/class-capture.php:365
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "Liên kết giỏ hàng này đã hết hạn. Có thể giỏ hàng của bạn đã được đặt hàng hoặc đã bị xóa."
+
+#: includes/class-capture.php:435
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "Bạn đã hủy đăng ký thành công. Chúng tôi sẽ không gửi thêm email nhắc nhở về giỏ hàng nữa."
+
+#: includes/class-capture.php:437
+msgid "This unsubscribe link is not valid."
+msgstr "Liên kết hủy đăng ký này không hợp lệ."
+
+#: includes/class-email-recovered.php:29
+msgid "Recovered cart"
+msgstr "Giỏ hàng đã khôi phục"
+
+#: includes/class-email-recovered.php:30
+msgid "Sent to the store when a shopper orders after a cart reminder."
+msgstr "Gửi cho cửa hàng khi khách hàng đặt hàng sau khi nhận email nhắc nhở giỏ hàng."
+
+#: includes/class-email-recovered.php:48
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: Đã khôi phục giỏ hàng bị bỏ quên, đơn hàng #{order_number}"
+
+#: includes/class-email-recovered.php:57
+msgid "Abandoned cart recovered"
+msgstr "Đã khôi phục giỏ hàng bị bỏ quên"
+
+#: includes/class-email-recovered.php:123
+msgid "Recipient(s)"
+msgstr "Người nhận"
+
+#. translators: %s: admin email
+#: includes/class-email-recovered.php:126
+#, php-format
+msgid "Enter recipients (comma separated). Defaults to %s."
+msgstr "Nhập người nhận (phân cách bằng dấu phẩy). Mặc định là %s."
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:45
+#, php-format
+msgid "Abandoned cart reminder %d"
+msgstr "Nhắc nhở giỏ hàng bị bỏ quên %d"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:47
+#, php-format
+msgid "Reminder %d sent to shoppers who left items in their cart. Timing and discount are set under WooCommerce > Settings > Cart recovery."
+msgstr "Nhắc nhở %d được gửi cho khách hàng còn để sản phẩm trong giỏ hàng. Thời gian gửi và giảm giá được thiết lập tại WooCommerce > Cài đặt > Khôi phục giỏ hàng."
+
+#: includes/class-email-reminder.php:66
+msgid "Did you forget something?"
+msgstr "Bạn có quên gì không?"
+
+#: includes/class-email-reminder.php:67
+msgid "Your cart is still waiting for you"
+msgstr "Giỏ hàng của bạn vẫn đang chờ bạn"
+
+#: includes/class-email-reminder.php:68
+msgid "Last reminder: your cart"
+msgstr "Nhắc nhở cuối cùng: giỏ hàng của bạn"
+
+#: includes/class-email-reminder.php:80
+msgid "You left something in your cart"
+msgstr "Bạn còn để quên sản phẩm trong giỏ hàng"
+
+#: includes/class-email-reminder.php:81
+msgid "Still thinking it over?"
+msgstr "Bạn vẫn đang cân nhắc?"
+
+#: includes/class-email-reminder.php:82
+msgid "Your cart will not wait forever"
+msgstr "Giỏ hàng của bạn sẽ không chờ mãi đâu"
+
+#: includes/class-email-reminder.php:93
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "Có câu hỏi về sản phẩm hoặc giao hàng? Chỉ cần trả lời email này."
+
+#. translators: %s: placeholder list
+#: includes/class-email-reminder.php:188
+#, php-format
+msgid "Available placeholders: %s"
+msgstr "Các mã thay thế có sẵn: %s"
+
+#: includes/class-list-table.php:38
+msgid "Cart total"
+msgstr "Tổng giỏ hàng"
+
+#: includes/class-list-table.php:42
+msgid "Last activity"
+msgstr "Hoạt động gần nhất"
+
+#: includes/class-list-table.php:66
+#: includes/class-list-table.php:161
+msgid "Delete"
+msgstr "Xóa"
+
+#: includes/class-list-table.php:79
+msgid "All"
+msgstr "Tất cả"
+
+#: includes/class-list-table.php:160
+msgid "View"
+msgstr "Xem"
+
+#. translators: %s: human time difference
+#: includes/class-list-table.php:187
+#, php-format
+msgid "%s ago"
+msgstr "%s trước"
+
+#: includes/class-list-table.php:198
+msgid "No carts captured yet."
+msgstr "Chưa có giỏ hàng nào được lưu."
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:571
+#, php-format
+msgid "Abandoned cart #%d reminder"
+msgstr "Nhắc nhở giỏ hàng bị bỏ quên #%d"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:798
+#, php-format
+msgid "Recovered abandoned cart #%d."
+msgstr "Đã khôi phục giỏ hàng bị bỏ quên #%d."
+
+#: includes/class-privacy.php:105
+msgid "Created"
+msgstr "Ngày tạo"
+
+#: includes/class-privacy.php:140
+msgid "When you enter your email address on the checkout page, we save it together with the contents of your cart (and your name and phone number, if entered) so we can remind you by email if you do not finish your order. Every reminder contains a link to stop further reminders. This data is deleted once it is no longer needed, at the latest after the retention period set by the store."
+msgstr "Khi bạn nhập địa chỉ email tại trang thanh toán, chúng tôi sẽ lưu email đó cùng với nội dung giỏ hàng của bạn (và tên, số điện thoại nếu bạn đã nhập) để có thể gửi email nhắc nhở nếu bạn chưa hoàn tất đơn hàng. Mỗi email nhắc nhở đều có liên kết để dừng nhận các nhắc nhở tiếp theo. Dữ liệu này sẽ bị xóa khi không còn cần thiết, chậm nhất là sau thời hạn lưu trữ do cửa hàng thiết lập."
+
+#: includes/class-settings.php:22
+msgid "Cart recovery"
+msgstr "Khôi phục giỏ hàng"
+
+#. translators: %s: URL of the abandoned carts list
+#: includes/class-settings.php:42
+#, php-format
+msgid "Carts are saved once a shopper enters a valid email on the checkout page (logged-in customers automatically). See them under <a href=\"%s\">WooCommerce &gt; Abandoned carts</a>."
+msgstr "Giỏ hàng được lưu khi khách hàng nhập email hợp lệ tại trang thanh toán (khách hàng đã đăng nhập được lưu tự động). Xem danh sách tại <a href=\"%s\">WooCommerce &gt; Giỏ hàng bị bỏ quên</a>."
+
+#: includes/class-settings.php:46
+msgid "Enable"
+msgstr "Bật"
+
+#: includes/class-settings.php:47
+msgid "Capture carts and send reminders"
+msgstr "Lưu giỏ hàng và gửi nhắc nhở"
+
+#: includes/class-settings.php:53
+msgid "Abandoned after"
+msgstr "Coi là bị bỏ quên sau"
+
+#: includes/class-settings.php:54
+msgid "minutes without activity"
+msgstr "phút không có hoạt động"
+
+#: includes/class-settings.php:62
+msgid "Ignore roles"
+msgstr "Bỏ qua vai trò"
+
+#: includes/class-settings.php:63
+msgid "Carts of users with these roles are never saved."
+msgstr "Giỏ hàng của người dùng có các vai trò này sẽ không bao giờ được lưu."
+
+#: includes/class-settings.php:71
+msgid "Privacy notice"
+msgstr "Thông báo quyền riêng tư"
+
+#: includes/class-settings.php:72
+msgid "Show a notice under the checkout email field"
+msgstr "Hiển thị thông báo bên dưới trường email ở trang thanh toán"
+
+#: includes/class-settings.php:78
+msgid "Notice text"
+msgstr "Nội dung thông báo"
+
+#: includes/class-settings.php:82
+msgid "Leave empty to use the default (translated) text."
+msgstr "Để trống để sử dụng nội dung mặc định (đã dịch)."
+
+#: includes/class-settings.php:92
+msgid "Each reminder is a WooCommerce email: edit its subject and text, or turn it off, under WooCommerce &gt; Settings &gt; Emails. Delays count from the moment the cart was abandoned."
+msgstr "Mỗi nhắc nhở là một email WooCommerce: chỉnh sửa tiêu đề và nội dung, hoặc tắt email tại WooCommerce &gt; Cài đặt &gt; Email. Thời gian chờ được tính từ lúc giỏ hàng bị bỏ quên."
+
+#: includes/class-settings.php:96
+msgid "Number of reminders"
+msgstr "Số lượng nhắc nhở"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:113
+#, php-format
+msgid "Reminder %d: send after"
+msgstr "Nhắc nhở %d: gửi sau"
+
+#. translators: %s: URL of the email settings
+#: includes/class-settings.php:115
+#, php-format
+msgid "minutes after the cart was abandoned (60 = 1 hour, 1440 = 1 day). <a href=\"%s\">Edit email</a>"
+msgstr "phút kể từ khi giỏ hàng bị bỏ quên (60 = 1 giờ, 1440 = 1 ngày). <a href=\"%s\">Chỉnh sửa email</a>"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:124
+#, php-format
+msgid "Reminder %d: discount"
+msgstr "Nhắc nhở %d: giảm giá"
+
+#: includes/class-settings.php:125
+msgid "% coupon (0 = no coupon)"
+msgstr "% giảm giá bằng mã ưu đãi (0 = không tạo mã)"
+
+#: includes/class-settings.php:142
+msgid "Coupon validity"
+msgstr "Thời hạn mã ưu đãi"
+
+#: includes/class-settings.php:143
+msgid "days. Coupons are single-use and limited to the shopper's email."
+msgstr "ngày. Mã ưu đãi chỉ dùng một lần và chỉ áp dụng cho email của khách hàng."
+
+#: includes/class-settings.php:151
+msgid "Restoring a cart"
+msgstr "Khôi phục giỏ hàng"
+
+#: includes/class-settings.php:152
+msgid "Replace the items already in the shopper's cart (otherwise the saved items are added)"
+msgstr "Thay thế các sản phẩm đã có trong giỏ hàng của khách (nếu không, các sản phẩm đã lưu sẽ được thêm vào)"
+
+#: includes/class-settings.php:162
+msgid "Data"
+msgstr "Dữ liệu"
+
+#: includes/class-settings.php:167
+msgid "Keep carts for"
+msgstr "Lưu giỏ hàng trong"
+
+#: includes/class-settings.php:168
+msgid "days, then delete them"
+msgstr "ngày, sau đó xóa"
+
+#. translators: 1: shopper email, 2: number of reminders sent
+#: templates/emails/lean-cart-recovery-recovered.php:26
+#: templates/emails/plain/lean-cart-recovery-recovered.php:21
+#, php-format
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s đã đặt hàng sau %2$d email nhắc nhở giỏ hàng."
+
+#. translators: %s: first name
+#: templates/emails/lean-cart-recovery-reminder.php:33
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr "Xin chào %s,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:35
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+msgid "Hi,"
+msgstr "Xin chào,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:39
+#: templates/emails/plain/lean-cart-recovery-reminder.php:27
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "Bạn còn để lại những sản phẩm này trong giỏ hàng. Chúng tôi đã lưu lại cho bạn, chỉ cần một cú nhấp là có thể hoàn tất đơn hàng."
+
+#. translators: 1: discount, e.g. 10%, 2: coupon code
+#: templates/emails/lean-cart-recovery-reminder.php:72
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "Hoàn tất đơn hàng ngay để được giảm %1$s với mã %2$s. Mã sẽ được áp dụng tự động khi bạn sử dụng nút bên dưới."
+
+#: templates/emails/lean-cart-recovery-reminder.php:78
+#: templates/emails/plain/lean-cart-recovery-reminder.php:36
+msgid "Complete your order"
+msgstr "Hoàn tất đơn hàng"
+
+#. translators: %s: unsubscribe link
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#, php-format
+msgid "Do not want these reminders? %s"
+msgstr "Không muốn nhận những nhắc nhở này? %s"
+
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#: templates/emails/plain/lean-cart-recovery-reminder.php:40
+msgid "Unsubscribe"
+msgstr "Hủy đăng ký"
+
+#. translators: 1: discount, 2: coupon code
+#: templates/emails/plain/lean-cart-recovery-reminder.php:34
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "Hoàn tất đơn hàng ngay để được giảm %1$s với mã %2$s. Mã sẽ được áp dụng tự động khi bạn sử dụng liên kết bên dưới."

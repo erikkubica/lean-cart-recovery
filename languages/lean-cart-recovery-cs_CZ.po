@@ -1,90 +1,530 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
 "Project-Id-Version: Lean Cart Recovery 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cart-recovery/issues\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Czech\n"
 "Language: cs_CZ\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Domain: lean-cart-recovery\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-msgid "We save your email and cart so we can remind you if you do not finish your order."
-msgstr "Váš e-mail a košík si uložíme, abychom vám mohli připomenout nedokončenou objednávku."
+#. Plugin Name of the plugin
+#: lean-cart-recovery.php:3
+#: includes/class-privacy.php:139
+msgid "Lean Cart Recovery"
+msgstr "Lean Cart Recovery"
 
-msgid "Did you forget something?"
-msgstr "Nezapomněli jste něco v košíku?"
+#. Plugin URI of the plugin
+#: lean-cart-recovery.php:4
+msgid "https://github.com/erikkubica/lean-cart-recovery"
+msgstr "https://github.com/erikkubica/lean-cart-recovery"
 
-msgid "Your cart is still waiting for you"
-msgstr "Váš košík na vás stále čeká"
+#. Description of the plugin
+#: lean-cart-recovery.php:5
+msgid "Lightweight abandoned cart recovery for WooCommerce: captures checkout carts, sends reminder emails through WooCommerce, restores carts with one click."
+msgstr "Odlehčená obnova opuštěných košíků pro WooCommerce: ukládá košíky z pokladny, posílá připomínky e-mailem přes WooCommerce a obnoví košík jedním kliknutím."
 
-msgid "Last reminder: your cart"
-msgstr "Poslední připomínka vašeho košíku"
+#. Author of the plugin
+#: lean-cart-recovery.php:12
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
 
-msgid "You left something in your cart"
-msgstr "Něco jste nechali v košíku"
+#. Author URI of the plugin
+#: lean-cart-recovery.php:13
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
 
-msgid "Still thinking it over?"
-msgstr "Ještě se rozhodujete?"
+#: includes/class-admin.php:39
+msgid "Open"
+msgstr "Otevřený"
 
-msgid "Your cart will not wait forever"
-msgstr "Váš košík nebude čekat věčně"
+#: includes/class-admin.php:40
+#: includes/class-admin.php:199
+msgid "Abandoned"
+msgstr "Opuštěný"
 
-msgid "Questions about a product or delivery? Just reply to this email."
-msgstr "Máte dotaz k produktu nebo dopravě? Stačí odpovědět na tento e-mail."
+#: includes/class-admin.php:41
+msgid "Recovered"
+msgstr "Zachráněný"
 
-msgid "Hi %s,"
-msgstr "Dobrý den %s,"
+#: includes/class-admin.php:42
+msgid "Ordered"
+msgstr "Objednaný"
 
-msgid "Hi,"
-msgstr "Dobrý den,"
+#: includes/class-admin.php:43
+#: includes/class-admin.php:192
+msgid "Unsubscribed"
+msgstr "Odhlášený"
 
-msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
-msgstr "tyto produkty jste nechali v košíku. Uložili jsme vám je, takže objednávku dokončíte jedním kliknutím."
+#: includes/class-admin.php:44
+#: includes/class-admin.php:193
+msgid "Expired"
+msgstr "Platnost vypršela"
 
-msgid "Total"
-msgstr "Celkem"
+#: includes/class-admin.php:55
+#: includes/class-admin.php:116
+msgid "Settings"
+msgstr "Nastavení"
 
-msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
-msgstr "Dokončete objednávku nyní a získejte slevu %1$s s kódem %2$s. Uplatní se automaticky, když použijete tlačítko níže."
-
-msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
-msgstr "Dokončete objednávku nyní a získejte slevu %1$s s kódem %2$s. Uplatní se automaticky, když použijete odkaz níže."
-
-msgid "Complete your order"
-msgstr "Dokončit objednávku"
-
-msgid "Do not want these reminders? %s"
-msgstr "Nechcete dostávat tyto připomínky? %s"
-
-msgid "Unsubscribe"
-msgstr "Odhlásit se"
-
-msgid "This cart link has expired. Your cart may already have been ordered or removed."
-msgstr "Platnost odkazu na košík vypršela. Košík už mohl být objednán nebo odstraněn."
-
-msgid "You have been unsubscribed. We will not send you any more cart reminders."
-msgstr "Odhlásili jste se. Další připomínky košíku vám už nepošleme."
-
-msgid "This unsubscribe link is not valid."
-msgstr "Tento odkaz pro odhlášení není platný."
-
-msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
-msgstr "[{site_title}]: Opuštěný košík zachráněn, objednávka č. {order_number}"
-
-msgid "Abandoned cart recovered"
-msgstr "Opuštěný košík zachráněn"
-
-msgid "%1$s placed an order after %2$d cart reminder(s)."
-msgstr "%1$s objednal(a) po %2$d připomínce/připomínkách košíku."
-
-msgid "Abandoned cart #%d reminder"
-msgstr "Připomínka opuštěného košíku #%d"
-
-msgid "Recovered abandoned cart #%d."
-msgstr "Zachráněný opuštěný košík #%d."
-
+#: includes/class-admin.php:63
+#: includes/class-admin.php:115
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+#: includes/class-privacy.php:77
+#: includes/class-settings.php:39
 msgid "Abandoned carts"
 msgstr "Opuštěné košíky"
 
+#. translators: %d: number of carts
+#: includes/class-admin.php:119
+#, php-format
+msgid "%d cart deleted."
+msgid_plural "%d carts deleted."
+msgstr[0] "%d košík byl smazán."
+msgstr[1] "%d košíky byly smazány."
+msgstr[2] "%d košíků bylo smazáno."
+
+#. translators: 1: abandoned count, 2: recovered count, 3: revenue
+#: includes/class-admin.php:124
+#, php-format
+msgid "Last 30 days: <strong>%1$d</strong> abandoned, <strong>%2$d</strong> recovered, <strong>%3$s</strong> recovered revenue."
+msgstr "Posledních 30 dní: <strong>%1$d</strong> opuštěných, <strong>%2$d</strong> zachráněných, <strong>%3$s</strong> získaných tržeb."
+
+#: includes/class-admin.php:135
+msgid "Search email"
+msgstr "Hledat e-mail"
+
+#. translators: %d: cart id
+#: includes/class-admin.php:150
+#, php-format
+msgid "Abandoned cart #%d"
+msgstr "Opuštěný košík #%d"
+
+#: includes/class-admin.php:151
+msgid "All carts"
+msgstr "Všechny košíky"
+
+#: includes/class-admin.php:153
+msgid "Cart not found."
+msgstr "Košík nebyl nalezen."
+
+#: includes/class-admin.php:158
+#: includes/class-list-table.php:37
+#: includes/class-privacy.php:81
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-admin.php:159
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr "Jméno"
+
+#: includes/class-admin.php:160
+#: includes/class-privacy.php:89
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/class-admin.php:161
+#: includes/class-list-table.php:40
+#: includes/class-privacy.php:101
+msgid "Status"
+msgstr "Stav"
+
+#: includes/class-admin.php:162
+#: includes/class-admin.php:172
+#: includes/class-privacy.php:97
+#: templates/emails/lean-cart-recovery-reminder.php:62
+#: templates/emails/plain/lean-cart-recovery-reminder.php:31
+msgid "Total"
+msgstr "Celkem"
+
+#: includes/class-admin.php:163
+msgid "Language"
+msgstr "Jazyk"
+
+#: includes/class-admin.php:164
+#: includes/class-list-table.php:41
+#: includes/class-settings.php:90
+msgid "Reminders"
+msgstr "Připomínky"
+
+#: includes/class-admin.php:165
+#: includes/class-list-table.php:43
+msgid "Order"
+msgstr "Objednávka"
+
+#: includes/class-admin.php:171
+#: includes/class-list-table.php:39
+#: includes/class-privacy.php:93
+msgid "Items"
+msgstr "Položky"
+
+#: includes/class-admin.php:172
+msgid "Product"
+msgstr "Produkt"
+
+#: includes/class-admin.php:172
+msgid "Quantity"
+msgstr "Množství"
+
+#: includes/class-admin.php:177
+msgid "Timeline"
+msgstr "Časová osa"
+
+#: includes/class-admin.php:179
+msgid "Cart captured"
+msgstr "Košík uložen"
+
+#: includes/class-admin.php:180
+msgid "Shopper came back"
+msgstr "Zákazník se vrátil"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:182
+#, php-format
+msgid "Reminder %s sent"
+msgstr "Připomínka %s odeslána"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:184
+#, php-format
+msgid "Reminder %s failed to send"
+msgstr "Připomínku %s se nepodařilo odeslat"
+
+#. translators: %s: reminder number
+#: includes/class-admin.php:186
+#, php-format
+msgid "Reminder %s skipped (email disabled)"
+msgstr "Připomínka %s přeskočena (e-mail je vypnutý)"
+
+#: includes/class-admin.php:187
+msgid "Recovery link opened"
+msgstr "Odkaz pro obnovení otevřen"
+
+#. translators: %s: order id
+#: includes/class-admin.php:189
+#, php-format
+msgid "Recovered by order #%s"
+msgstr "Zachráněno objednávkou #%s"
+
+#. translators: %s: order id
+#: includes/class-admin.php:191
+#, php-format
+msgid "Ordered before any reminder (order #%s)"
+msgstr "Objednáno před první připomínkou (objednávka #%s)"
+
+#: includes/class-admin.php:194
+msgid "Cart emptied"
+msgstr "Košík vyprázdněn"
+
+#: includes/class-admin.php:213
+msgid "Coupons:"
+msgstr "Kupóny:"
+
+#: includes/class-capture.php:103
+#: includes/class-settings.php:81
+msgid "We save your email and cart so we can remind you if you do not finish your order."
+msgstr "Váš e-mail a košík si uložíme, abychom vám mohli připomenout nedokončenou objednávku."
+
+#: includes/class-capture.php:365
+msgid "This cart link has expired. Your cart may already have been ordered or removed."
+msgstr "Platnost odkazu na košík vypršela. Košík už mohl být objednán nebo odstraněn."
+
+#: includes/class-capture.php:435
+msgid "You have been unsubscribed. We will not send you any more cart reminders."
+msgstr "Odhlásili jste se. Další připomínky košíku vám už nepošleme."
+
+#: includes/class-capture.php:437
+msgid "This unsubscribe link is not valid."
+msgstr "Tento odkaz pro odhlášení není platný."
+
+#: includes/class-email-recovered.php:29
+msgid "Recovered cart"
+msgstr "Zachráněný košík"
+
+#: includes/class-email-recovered.php:30
+msgid "Sent to the store when a shopper orders after a cart reminder."
+msgstr "Odesílá se obchodu, když zákazník objedná po připomínce košíku."
+
+#: includes/class-email-recovered.php:48
+msgid "[{site_title}]: Abandoned cart recovered, order #{order_number}"
+msgstr "[{site_title}]: Opuštěný košík zachráněn, objednávka č. {order_number}"
+
+#: includes/class-email-recovered.php:57
+msgid "Abandoned cart recovered"
+msgstr "Opuštěný košík zachráněn"
+
+#: includes/class-email-recovered.php:123
+msgid "Recipient(s)"
+msgstr "Příjemce(i)"
+
+#. translators: %s: admin email
+#: includes/class-email-recovered.php:126
+#, php-format
+msgid "Enter recipients (comma separated). Defaults to %s."
+msgstr "Zadejte příjemce (oddělené čárkou). Výchozí je %s."
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:45
+#, php-format
+msgid "Abandoned cart reminder %d"
+msgstr "Připomínka opuštěného košíku %d"
+
+#. translators: %d: reminder number
+#: includes/class-email-reminder.php:47
+#, php-format
+msgid "Reminder %d sent to shoppers who left items in their cart. Timing and discount are set under WooCommerce > Settings > Cart recovery."
+msgstr "Připomínka %d pro zákazníky, kteří nechali produkty v košíku. Načasování a slevu nastavíte ve WooCommerce > Nastavení > Obnova košíků."
+
+#: includes/class-email-reminder.php:66
+msgid "Did you forget something?"
+msgstr "Nezapomněli jste něco v košíku?"
+
+#: includes/class-email-reminder.php:67
+msgid "Your cart is still waiting for you"
+msgstr "Váš košík na vás stále čeká"
+
+#: includes/class-email-reminder.php:68
+msgid "Last reminder: your cart"
+msgstr "Poslední připomínka: váš košík"
+
+#: includes/class-email-reminder.php:80
+msgid "You left something in your cart"
+msgstr "Něco jste nechali v košíku"
+
+#: includes/class-email-reminder.php:81
+msgid "Still thinking it over?"
+msgstr "Ještě se rozhodujete?"
+
+#: includes/class-email-reminder.php:82
+msgid "Your cart will not wait forever"
+msgstr "Váš košík nebude čekat věčně"
+
+#: includes/class-email-reminder.php:93
+msgid "Questions about a product or delivery? Just reply to this email."
+msgstr "Máte dotaz k produktu nebo dopravě? Stačí odpovědět na tento e-mail."
+
+#. translators: %s: placeholder list
+#: includes/class-email-reminder.php:188
+#, php-format
+msgid "Available placeholders: %s"
+msgstr "Dostupné zástupné symboly: %s"
+
+#: includes/class-list-table.php:38
+msgid "Cart total"
+msgstr "Částka košíku"
+
+#: includes/class-list-table.php:42
+msgid "Last activity"
+msgstr "Poslední aktivita"
+
+#: includes/class-list-table.php:66
+#: includes/class-list-table.php:161
+msgid "Delete"
+msgstr "Smazat"
+
+#: includes/class-list-table.php:79
+msgid "All"
+msgstr "Vše"
+
+#: includes/class-list-table.php:160
+msgid "View"
+msgstr "Zobrazit"
+
+#. translators: %s: human time difference
+#: includes/class-list-table.php:187
+#, php-format
+msgid "%s ago"
+msgstr "před %s"
+
+#: includes/class-list-table.php:198
+msgid "No carts captured yet."
+msgstr "Zatím nebyly uloženy žádné košíky."
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:571
+#, php-format
+msgid "Abandoned cart #%d reminder"
+msgstr "Připomínka opuštěného košíku #%d"
+
+#. translators: %d: abandoned cart id
+#: includes/class-plugin.php:798
+#, php-format
+msgid "Recovered abandoned cart #%d."
+msgstr "Zachráněný opuštěný košík #%d."
+
+#: includes/class-privacy.php:105
+msgid "Created"
+msgstr "Vytvořeno"
+
+#: includes/class-privacy.php:140
+msgid "When you enter your email address on the checkout page, we save it together with the contents of your cart (and your name and phone number, if entered) so we can remind you by email if you do not finish your order. Every reminder contains a link to stop further reminders. This data is deleted once it is no longer needed, at the latest after the retention period set by the store."
+msgstr "Když na stránce pokladny zadáte svou e-mailovou adresu, uložíme ji spolu s obsahem vašeho košíku (a vaším jménem a telefonním číslem, pokud jste je zadali), abychom vám mohli e-mailem připomenout nedokončenou objednávku. Každá připomínka obsahuje odkaz pro zrušení dalších připomínek. Tyto údaje smažeme, jakmile už nejsou potřeba, nejpozději po uplynutí doby uchování nastavené obchodem."
+
+#: includes/class-settings.php:22
 msgid "Cart recovery"
-msgstr "Opuštěné košíky"
+msgstr "Obnova košíků"
+
+#. translators: %s: URL of the abandoned carts list
+#: includes/class-settings.php:42
+#, php-format
+msgid "Carts are saved once a shopper enters a valid email on the checkout page (logged-in customers automatically). See them under <a href=\"%s\">WooCommerce &gt; Abandoned carts</a>."
+msgstr "Košíky se ukládají, jakmile zákazník na stránce pokladny zadá platný e-mail (přihlášení zákazníci automaticky). Najdete je ve <a href=\"%s\">WooCommerce &gt; Opuštěné košíky</a>."
+
+#: includes/class-settings.php:46
+msgid "Enable"
+msgstr "Povolit"
+
+#: includes/class-settings.php:47
+msgid "Capture carts and send reminders"
+msgstr "Ukládat košíky a posílat připomínky"
+
+#: includes/class-settings.php:53
+msgid "Abandoned after"
+msgstr "Opuštěný po"
+
+#: includes/class-settings.php:54
+msgid "minutes without activity"
+msgstr "minutách bez aktivity"
+
+#: includes/class-settings.php:62
+msgid "Ignore roles"
+msgstr "Ignorovat role"
+
+#: includes/class-settings.php:63
+msgid "Carts of users with these roles are never saved."
+msgstr "Košíky uživatelů s těmito rolemi se nikdy neukládají."
+
+#: includes/class-settings.php:71
+msgid "Privacy notice"
+msgstr "Upozornění o ochraně soukromí"
+
+#: includes/class-settings.php:72
+msgid "Show a notice under the checkout email field"
+msgstr "Zobrazit upozornění pod polem e-mailu v pokladně"
+
+#: includes/class-settings.php:78
+msgid "Notice text"
+msgstr "Text upozornění"
+
+#: includes/class-settings.php:82
+msgid "Leave empty to use the default (translated) text."
+msgstr "Ponecháte-li prázdné, použije se výchozí (přeložený) text."
+
+#: includes/class-settings.php:92
+msgid "Each reminder is a WooCommerce email: edit its subject and text, or turn it off, under WooCommerce &gt; Settings &gt; Emails. Delays count from the moment the cart was abandoned."
+msgstr "Každá připomínka je e-mail WooCommerce: jeho předmět a text upravíte nebo ho vypnete ve WooCommerce &gt; Nastavení &gt; E-maily. Zpoždění se počítá od okamžiku, kdy byl košík opuštěn."
+
+#: includes/class-settings.php:96
+msgid "Number of reminders"
+msgstr "Počet připomínek"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:113
+#, php-format
+msgid "Reminder %d: send after"
+msgstr "Připomínka %d: odeslat po"
+
+#. translators: %s: URL of the email settings
+#: includes/class-settings.php:115
+#, php-format
+msgid "minutes after the cart was abandoned (60 = 1 hour, 1440 = 1 day). <a href=\"%s\">Edit email</a>"
+msgstr "minutách od opuštění košíku (60 = 1 hodina, 1440 = 1 den). <a href=\"%s\">Upravit e-mail</a>"
+
+#. translators: %d: reminder number
+#: includes/class-settings.php:124
+#, php-format
+msgid "Reminder %d: discount"
+msgstr "Připomínka %d: sleva"
+
+#: includes/class-settings.php:125
+msgid "% coupon (0 = no coupon)"
+msgstr "% slevový kupón (0 = bez kupónu)"
+
+#: includes/class-settings.php:142
+msgid "Coupon validity"
+msgstr "Platnost kupónu"
+
+#: includes/class-settings.php:143
+msgid "days. Coupons are single-use and limited to the shopper's email."
+msgstr "dní. Kupóny jsou jednorázové a vázané na e-mail zákazníka."
+
+#: includes/class-settings.php:151
+msgid "Restoring a cart"
+msgstr "Obnovení košíku"
+
+#: includes/class-settings.php:152
+msgid "Replace the items already in the shopper's cart (otherwise the saved items are added)"
+msgstr "Nahradit produkty, které už zákazník má v košíku (jinak se uložené produkty přidají)"
+
+#: includes/class-settings.php:162
+msgid "Data"
+msgstr "Údaje"
+
+#: includes/class-settings.php:167
+msgid "Keep carts for"
+msgstr "Uchovávat košíky"
+
+#: includes/class-settings.php:168
+msgid "days, then delete them"
+msgstr "dní, poté je smazat"
+
+#. translators: 1: shopper email, 2: number of reminders sent
+#: templates/emails/lean-cart-recovery-recovered.php:26
+#: templates/emails/plain/lean-cart-recovery-recovered.php:21
+#, php-format
+msgid "%1$s placed an order after %2$d cart reminder(s)."
+msgstr "%1$s objednal(a) po %2$d připomínce/připomínkách košíku."
+
+#. translators: %s: first name
+#: templates/emails/lean-cart-recovery-reminder.php:33
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+#, php-format
+msgid "Hi %s,"
+msgstr "Dobrý den, %s,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:35
+#: templates/emails/plain/lean-cart-recovery-reminder.php:26
+msgid "Hi,"
+msgstr "Dobrý den,"
+
+#: templates/emails/lean-cart-recovery-reminder.php:39
+#: templates/emails/plain/lean-cart-recovery-reminder.php:27
+msgid "You left these items in your cart. We saved them for you, so you can finish your order in a click."
+msgstr "tyto produkty jste nechali v košíku. Uložili jsme vám je, takže objednávku dokončíte jedním kliknutím."
+
+#. translators: 1: discount, e.g. 10%, 2: coupon code
+#: templates/emails/lean-cart-recovery-reminder.php:72
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the button below."
+msgstr "Dokončete objednávku nyní a získejte slevu %1$s s kódem %2$s. Uplatní se automaticky, když použijete tlačítko níže."
+
+#: templates/emails/lean-cart-recovery-reminder.php:78
+#: templates/emails/plain/lean-cart-recovery-reminder.php:36
+msgid "Complete your order"
+msgstr "Dokončit objednávku"
+
+#. translators: %s: unsubscribe link
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#, php-format
+msgid "Do not want these reminders? %s"
+msgstr "Nechcete dostávat tyto připomínky? %s"
+
+#: templates/emails/lean-cart-recovery-reminder.php:89
+#: templates/emails/plain/lean-cart-recovery-reminder.php:40
+msgid "Unsubscribe"
+msgstr "Odhlásit se"
+
+#. translators: 1: discount, 2: coupon code
+#: templates/emails/plain/lean-cart-recovery-reminder.php:34
+#, php-format
+msgid "Finish your order now and get %1$s off with the code %2$s. It is applied automatically when you use the link below."
+msgstr "Dokončete objednávku nyní a získejte slevu %1$s s kódem %2$s. Uplatní se automaticky, když použijete odkaz níže."
